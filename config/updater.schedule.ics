@@ -1,0 +1,10 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Playlist Studio//Updater//EN
+BEGIN:VEVENT
+UID:daily-updater@playlist-studio
+SUMMARY:Spotify Playlist Updater
+DTSTART;TZID=Pacific/Honolulu:20261227T050000
+RRULE:FREQ=DAILY
+END:VEVENT
+END:VCALENDAR

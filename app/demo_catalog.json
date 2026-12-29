@@ -1,0 +1,2206 @@
+{
+  "tracks": [
+    {
+      "spotify_track_id": "d000000000000000000000",
+      "spotify_uri": "spotify:track:d000000000000000000000",
+      "name": "Quiet Arrival",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000001",
+      "spotify_uri": "spotify:track:d000000000000000000001",
+      "name": "Soft Signals",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000002",
+      "spotify_uri": "spotify:track:d000000000000000000002",
+      "name": "Folding Light",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000003",
+      "spotify_uri": "spotify:track:d000000000000000000003",
+      "name": "City Windows",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000004",
+      "spotify_uri": "spotify:track:d000000000000000000004",
+      "name": "Late Morning",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000005",
+      "spotify_uri": "spotify:track:d000000000000000000005",
+      "name": "Afterimage",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000006",
+      "spotify_uri": "spotify:track:d000000000000000000006",
+      "name": "Corner Light",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000007",
+      "spotify_uri": "spotify:track:d000000000000000000007",
+      "name": "Slate and Sea",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000008",
+      "spotify_uri": "spotify:track:d000000000000000000008",
+      "name": "Moving Lines",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000009",
+      "spotify_uri": "spotify:track:d000000000000000000009",
+      "name": "First Train",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000010",
+      "spotify_uri": "spotify:track:d000000000000000000010",
+      "name": "Paper Skies",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000011",
+      "spotify_uri": "spotify:track:d000000000000000000011",
+      "name": "Open Water",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000012",
+      "spotify_uri": "spotify:track:d000000000000000000012",
+      "name": "Short Wave",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000013",
+      "spotify_uri": "spotify:track:d000000000000000000013",
+      "name": "Slow Orbit",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000014",
+      "spotify_uri": "spotify:track:d000000000000000000014",
+      "name": "Rooftop Air",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000015",
+      "spotify_uri": "spotify:track:d000000000000000000015",
+      "name": "Northbound",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000016",
+      "spotify_uri": "spotify:track:d000000000000000000016",
+      "name": "Second Sunrise",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000017",
+      "spotify_uri": "spotify:track:d000000000000000000017",
+      "name": "Night Bus",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000018",
+      "spotify_uri": "spotify:track:d000000000000000000018",
+      "name": "Small Hours",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000019",
+      "spotify_uri": "spotify:track:d000000000000000000019",
+      "name": "Blue Distance",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000020",
+      "spotify_uri": "spotify:track:d000000000000000000020",
+      "name": "Last Crossing",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000021",
+      "spotify_uri": "spotify:track:d000000000000000000021",
+      "name": "Still Horizon",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000022",
+      "spotify_uri": "spotify:track:d000000000000000000022",
+      "name": "Daylight Radio",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d000000000000000000023",
+      "spotify_uri": "spotify:track:d000000000000000000023",
+      "name": "In Transit",
+      "artists": [
+        {
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Indie pop",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "June Harbor",
+          "spotify_uri": "spotify:artist:a000000000000000000000",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Indie pop"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000000",
+      "spotify_uri": "spotify:track:d100000000000000000000",
+      "name": "Quiet Arrival (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000001",
+      "spotify_uri": "spotify:track:d100000000000000000001",
+      "name": "Soft Signals (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000002",
+      "spotify_uri": "spotify:track:d100000000000000000002",
+      "name": "Folding Light (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000003",
+      "spotify_uri": "spotify:track:d100000000000000000003",
+      "name": "City Windows (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000004",
+      "spotify_uri": "spotify:track:d100000000000000000004",
+      "name": "Late Morning (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000005",
+      "spotify_uri": "spotify:track:d100000000000000000005",
+      "name": "Afterimage (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000006",
+      "spotify_uri": "spotify:track:d100000000000000000006",
+      "name": "Corner Light (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000007",
+      "spotify_uri": "spotify:track:d100000000000000000007",
+      "name": "Slate and Sea (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000008",
+      "spotify_uri": "spotify:track:d100000000000000000008",
+      "name": "Moving Lines (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000009",
+      "spotify_uri": "spotify:track:d100000000000000000009",
+      "name": "First Train (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000010",
+      "spotify_uri": "spotify:track:d100000000000000000010",
+      "name": "Paper Skies (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000011",
+      "spotify_uri": "spotify:track:d100000000000000000011",
+      "name": "Open Water (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000012",
+      "spotify_uri": "spotify:track:d100000000000000000012",
+      "name": "Short Wave (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000013",
+      "spotify_uri": "spotify:track:d100000000000000000013",
+      "name": "Slow Orbit (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000014",
+      "spotify_uri": "spotify:track:d100000000000000000014",
+      "name": "Rooftop Air (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000015",
+      "spotify_uri": "spotify:track:d100000000000000000015",
+      "name": "Northbound (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000016",
+      "spotify_uri": "spotify:track:d100000000000000000016",
+      "name": "Second Sunrise (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000017",
+      "spotify_uri": "spotify:track:d100000000000000000017",
+      "name": "Night Bus (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000018",
+      "spotify_uri": "spotify:track:d100000000000000000018",
+      "name": "Small Hours (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000019",
+      "spotify_uri": "spotify:track:d100000000000000000019",
+      "name": "Blue Distance (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000020",
+      "spotify_uri": "spotify:track:d100000000000000000020",
+      "name": "Last Crossing (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000021",
+      "spotify_uri": "spotify:track:d100000000000000000021",
+      "name": "Still Horizon (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000022",
+      "spotify_uri": "spotify:track:d100000000000000000022",
+      "name": "Daylight Radio (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d100000000000000000023",
+      "spotify_uri": "spotify:track:d100000000000000000023",
+      "name": "In Transit (After Hours)",
+      "artists": [
+        {
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Electronic",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Nova Vale",
+          "spotify_uri": "spotify:artist:a000000000000000000001",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Electronic"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000000",
+      "spotify_uri": "spotify:track:d200000000000000000000",
+      "name": "Quiet Arrival (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000001",
+      "spotify_uri": "spotify:track:d200000000000000000001",
+      "name": "Soft Signals (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000002",
+      "spotify_uri": "spotify:track:d200000000000000000002",
+      "name": "Folding Light (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000003",
+      "spotify_uri": "spotify:track:d200000000000000000003",
+      "name": "City Windows (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000004",
+      "spotify_uri": "spotify:track:d200000000000000000004",
+      "name": "Late Morning (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000005",
+      "spotify_uri": "spotify:track:d200000000000000000005",
+      "name": "Afterimage (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000006",
+      "spotify_uri": "spotify:track:d200000000000000000006",
+      "name": "Corner Light (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000007",
+      "spotify_uri": "spotify:track:d200000000000000000007",
+      "name": "Slate and Sea (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000008",
+      "spotify_uri": "spotify:track:d200000000000000000008",
+      "name": "Moving Lines (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000009",
+      "spotify_uri": "spotify:track:d200000000000000000009",
+      "name": "First Train (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000010",
+      "spotify_uri": "spotify:track:d200000000000000000010",
+      "name": "Paper Skies (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000011",
+      "spotify_uri": "spotify:track:d200000000000000000011",
+      "name": "Open Water (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000012",
+      "spotify_uri": "spotify:track:d200000000000000000012",
+      "name": "Short Wave (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000013",
+      "spotify_uri": "spotify:track:d200000000000000000013",
+      "name": "Slow Orbit (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000014",
+      "spotify_uri": "spotify:track:d200000000000000000014",
+      "name": "Rooftop Air (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000015",
+      "spotify_uri": "spotify:track:d200000000000000000015",
+      "name": "Northbound (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000016",
+      "spotify_uri": "spotify:track:d200000000000000000016",
+      "name": "Second Sunrise (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000017",
+      "spotify_uri": "spotify:track:d200000000000000000017",
+      "name": "Night Bus (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000018",
+      "spotify_uri": "spotify:track:d200000000000000000018",
+      "name": "Small Hours (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000019",
+      "spotify_uri": "spotify:track:d200000000000000000019",
+      "name": "Blue Distance (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000020",
+      "spotify_uri": "spotify:track:d200000000000000000020",
+      "name": "Last Crossing (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000021",
+      "spotify_uri": "spotify:track:d200000000000000000021",
+      "name": "Still Horizon (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000022",
+      "spotify_uri": "spotify:track:d200000000000000000022",
+      "name": "Daylight Radio (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    },
+    {
+      "spotify_track_id": "d200000000000000000023",
+      "spotify_uri": "spotify:track:d200000000000000000023",
+      "name": "In Transit (Daybreak)",
+      "artists": [
+        {
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002"
+        }
+      ],
+      "sources": [
+        {
+          "type": "genre",
+          "name": "Soul",
+          "match_kind": "manual"
+        },
+        {
+          "type": "similar_artist",
+          "name": "Avery Dusk",
+          "spotify_uri": "spotify:artist:a000000000000000000002",
+          "match_kind": "artist_track"
+        }
+      ],
+      "categories": [
+        {
+          "type": "genre",
+          "name": "Soul"
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "spotify_show_id": "s000000000000000000000",
+      "spotify_uri": "spotify:show:s000000000000000000000",
+      "name": "Field Notes Radio",
+      "publishers": [
+        "Demo Audio Lab"
+      ],
+      "latest_episode": {
+        "name": "Field Notes Radio · A fresh start",
+        "spotify_uri": "spotify:episode:e000000000000000000000",
+        "release_date": "2026-01-03"
+      }
+    },
+    {
+      "spotify_show_id": "s000000000000000000001",
+      "spotify_uri": "spotify:show:s000000000000000000001",
+      "name": "The Daily Orbit",
+      "publishers": [
+        "Demo Audio Lab"
+      ],
+      "latest_episode": {
+        "name": "The Daily Orbit · A fresh start",
+        "spotify_uri": "spotify:episode:e000000000000000000001",
+        "release_date": "2026-01-02"
+      }
+    },
+    {
+      "spotify_show_id": "s000000000000000000002",
+      "spotify_uri": "spotify:show:s000000000000000000002",
+      "name": "Small Stories",
+      "publishers": [
+        "Studio Samples"
+      ],
+      "latest_episode": {
+        "name": "Small Stories · A fresh start",
+        "spotify_uri": "spotify:episode:e000000000000000000002",
+        "release_date": "2026-01-01"
+      }
+    }
+  ],
+  "playlists": []
+}

@@ -1,0 +1,11 @@
+.app-state/
+__pycache__/
+*.pyc
+
+# Personal workspace state and deployment secrets
+/data/*_memory.json
+/data/drive.json
+/data/.drive-*
+.env
+.env.*
+/dist/
